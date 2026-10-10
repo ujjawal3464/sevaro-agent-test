@@ -77,7 +77,12 @@ export function extractDrafts(text: string, occurredAt: string): Draft[] {
           assertion: "explicit_unknown",
           occurredAt,
         });
-      else if (/\b(at|was|around|about)\b.*\d/i.test(s))
+      // Speech-to-text often writes times as words ("six thirty", "noon").
+      else if (
+        /\b(at|was|around|about)\b.*(\d|\b(one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|noon|midnight)\b)/i.test(
+          s,
+        )
+      )
         push({
           id: "stt-lkw-" + found.size,
           fieldId: "last_known_well_status",

@@ -84,6 +84,9 @@ it("voice drafts handle negation, questions, history and contradictions conserva
   });
   expect(pick("Is there an LVO? We should check for LVO.")).toEqual({});
   expect(pick("She had a prior LVO last year.")).toEqual({});
+  expect(pick("Last known well was at about six thirty this evening.")).toEqual({
+    last_known_well_status: "Known",
+  });
   expect(pick("Last known well is unknown, family found her this morning.")).toEqual({
     last_known_well_status: "Unknown",
   });
