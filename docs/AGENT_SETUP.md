@@ -31,7 +31,7 @@ Site settings → Environment variables (Netlify reserves `AWS_*` names, so Bedr
 
 | Variable | Example |
 |---|---|
-| `AGENT_DEMO_TOKEN` | a team passcode, e.g. `team05-lvo` |
+| `AGENT_DEMO_TOKEN` | a passcode only your team knows (invent your own; never reuse an example) |
 | `BEDROCK_REGION` | `us-east-1` |
 | `BEDROCK_ACCESS_KEY_ID` | from IAM |
 | `BEDROCK_SECRET_ACCESS_KEY` | from IAM |
